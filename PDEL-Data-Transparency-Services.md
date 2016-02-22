@@ -15,4 +15,6 @@ When considering using these services, we ask that PIs send a short description 
 * Do you have final results that have been or are about to be submitted to a journal? 
 * Can you share the data and code for replication?
 * Are we able to publish the raw data within two years? (we can embargo publication for this period)
-How
+* How likely do you think these data will be used by other researchers? (On a scale from 1-10)
+
+
