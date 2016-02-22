@@ -9,4 +9,4 @@
 
 * Upon completion of the project, the PI must remove the RA's permissions to the shared folder (i.e. unshare the folder).  
 ** When you remove members, you'll be given the option to let them keep a copy of the shared folder and its files. If you choose not to, the files will be removed from the members' online accounts immediately and from their linked computers the next time they sync using the Dropbox desktop application. In this case the files will be permanently deleted from those accounts, meaning they can't be recovered even with Dropbox's restore feature. See https://www.dropbox.com/en/help/314. 
-* The RA must confirm that the folder has been removed from the RA's computer. For some projects, the PI must require the RA to be present during the unsharing in order to confirm the removal of the files from the RA's computer. 
+* The RA must confirm that the folder has been removed from the RA's computer. For some projects, the PI may require the RA to be present during the unsharing in order to confirm the removal of the files from the RA's computer. 
