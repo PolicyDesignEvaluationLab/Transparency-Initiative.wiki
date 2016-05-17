@@ -1,4 +1,4 @@
-The following is a description of the process our GSRs use to streamline code, anonymize personally identifying data, organize files, and replicate analyses for PIs. The goal is to create complete replication materials for public dissemination that meet the following standards:
+The following is a description of the process our GSRs use to streamline code, anonymize personally identifying data, organize files, and replicate analyses for PIs. The goal is to create complete replication materials for public dissemination that meet the following **standards**:
 
 - **Files are complete**. All of the data, code, and supplementary materials (e.g., codebooks) needed to generate and interpret results (tables, figures, etc.) are included and organized in an intuitive manner. Unnecessary ancillary files (e.g., old versions of code and data, etc.) should not be included.
 - **Personal data are protected**. As we know from the IRB process, personally identifiable information (PII)--names, phone numbers, email, addresses, etc.--cannot be included in a public dataset. When possible, anonymization of PII should come sequentially before  merging and cleaning so that the data and code for these processes can be shared publicly.
@@ -7,14 +7,14 @@ The following is a description of the process our GSRs use to streamline code, a
 
 Note that this process is based mostly on experiences working with project files stored locally or in Dropbox without version control software (the current setup used by a majority of our PIs). However, many of the following steps would be faster, easier, or unnecessary with platforms like Open Science Framework [OSF](https://osf.io/) or [Git](https://git-scm.com/), and we encourage researchers to make the switch for future projects!
 
-## 1. **Setup a separate folder for the replication files:
+# 1. Setup a separate folder for the replication files:
 Good replication files will contain all the materials that are necessary reproduce the study results--including data merging, cleaning, and analysis--with few extraneous files. Rather than copying or cleaning out existing directories, we've found it best to create a new, clean folder, and then add to it only those files needed for replication. This helps preserve the original data and code and avoid extraneous material. This folder can be organized in a number of ways appropriate to type and number of files you will have, but the structure should be clear and logical. See [here](https://github.com/PolicyDesignEvaluationLab/Transparency-Initiative/wiki/Folder-Structure) for an example.
 
 - Create a new (empty!) replication folder (e.g., "RCT_replication_files"), within your project directory. [Note: if you're using Dropbox, see [here](https://github.com/PolicyDesignEvaluationLab/Transparency-Initiative/wiki/Protocol-for-Sharing-Data-via-Dropbox) for more tips on sharing folders with RAs in a way that protects PII data.]
 - Create subfolders such as "/code", "/data_clean", "/data_raw", "/output", and "/extra".
 - Add a "readme.txt" file, and as you go through the workflow below, document each file in the replication folder (ideally including its function and source), along with other info such as system and software requirements.
 
-## 2. Initial replication:
+# 2. Initial replication:
 Identify the source of any problems in the code is easiest if you do the replication iteratively, beginning with the original code and data--if you clean and restructure documents before replication, it's hard to know if any errors come from the original code or from your edits. I find that it's easiest to start with the final analysis and work your way backwards in the code through the cleaning and merging processes. In each case, the original code and data files are COPIED (not moved) into the replication folder. Absent a version control system, this is the best way to protect the original work.
 
 - **Check analysis:**
@@ -29,7 +29,7 @@ Identify the source of any problems in the code is easiest if you do the replica
     - Run the analysis file debugged above on the newly created data file
     - If you get different results than step #1, there is a problem with the merging/cleaning code
 
-## 3. Clean and curate:
+# 3. Clean and curate:
 
 Once the original code has been cleaned and debugged, it's time to improve legibility and organization. If you've developed your files with public consumption in mind from the beginning, this process should go quickly. Other resources--see [here](http://www.brown.edu/Research/Shapiro/pdfs/CodeAndData.pdf) or [here](http://www.bitss.org/education/manual-of-best-practices/)[1]--give a more thorough set of coding best practices, but basic steps include:
 
@@ -53,7 +53,7 @@ Once the original code has been cleaned and debugged, it's time to improve legib
     - Include codebook where necessary
     - Update the readme file as needed
 
-## 4. Final replication:
+# 4. Final replication:
 Now that you have cleaned and reorganized script files, rerun the entire process--including data merging, cleaning and analysis--to make sure the results are consistent. Once discrepancies are addressed, the files are ready to send!
 
 We hope that this serves as a useful resource for other researchers (or their RAs) who need to disseminate data and code for existing projects. Furthermore, we hope that creating awareness about these backend processes will encourage researchers to plan for them as they begin new projects, reducing the time and resources needed to prepare replication files in the future. Questions and feedback are very welcome!
