@@ -1,6 +1,6 @@
 # Folder Structure Best Practices 
 ***
-The following is a suggested structure for organizing data and code related to a research project in a way that others can more easily understand and replicate your project. We've created a template folder ([download here](Transparency-Initiative/TEMPLATE_replication_files.zip)) that includes a basic folder structure, readme file, and suggested headings for code in R and Stata. These specifics may not work for every situation, but the concept can be adapted to just about any project. In general:
+The following is a suggested structure for organizing data and code related to a research project in a way that others can more easily understand and replicate your project. We've created a template folder ([download here](https://github.com/PolicyDesignEvaluationLab/Transparency-Initiative/blob/master/TEMPLATE_replication_files.zip)) that includes a basic folder structure, readme file, and suggested headings for code in R and Stata. These specifics may not work for every situation, but the concept can be adapted to just about any project. In general:
 
 * Data folders should be broken down into raw data, cleaned data, and/or final data for analysis (and any other categories that may be necessary). 
 
