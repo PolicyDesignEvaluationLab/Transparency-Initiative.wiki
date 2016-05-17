@@ -1,6 +1,4 @@
-When sharing data with research assistants, the following protocol helps ensure data security and the limited distribution of data that contains personally identifiable information (PII). 
-
-***
+When sharing data with research assistants, the following protocol helps ensure data security and the limited distribution of data that contains personally identifiable information (PII):
 
 * The Principal Investigator (PI) should share a folder containing the data with the Research Assistant (RA). PI must maintain ownership of the folder. For instructions on how to share a folder in dropbox, see https://www.dropbox.com/en/help/19. 
 
