@@ -1,1 +1,1 @@
-Welcome to the Transparency wiki!
+Welcome to the PDEL Transparency Initiative wiki!
