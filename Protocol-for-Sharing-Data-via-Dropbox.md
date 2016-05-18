@@ -1,4 +1,4 @@
-# Protocol for Sharing Data vis Dropbox
+# Protocol for Sharing Data via Dropbox
 
 When sharing data with research assistants, the following protocol helps ensure data security and the limited distribution of data that contains personally identifiable information (PII):
 
