@@ -16,7 +16,7 @@ Good replication files will contain all the materials that are necessary to repr
 - Add a "readme.txt" file, and as you go through the workflow below, document each file in the replication folder (ideally including its function and source), along with other info such as system and software requirements.
 
 # 2. Initial replication:
-Identifying the source of any problems in the code is easiest if you do the replication iteratively, beginning with the original code and data--if you clean and restructure documents before replication, it's hard to know if any errors come from the original code or from your edits. I find that it's easiest to start with the final analysis and work your way backwards in the code through the cleaning and merging processes. In each case, the original code and data files are COPIED (not moved) into the replication folder. Absent a version control system, this is the best way to protect the original work.
+Identifying the source of any problems in the code is easiest if you do the replication iteratively, beginning with the original code and data--if you clean and restructure documents before replication, it's hard to know if any errors come from the original code or from your edits. We find that it's easiest to start with the final analysis and work your way backwards in the code through the cleaning and merging processes. In each case, the original code and data files are COPIED (not moved) into the replication folder. Absent a version control system, this is the best way to protect the original work.
 
 1. **Check analysis:**
     - Copy the original analysis script(s) into RCT_replication_files/code
@@ -60,4 +60,4 @@ Now that you have cleaned and reorganized script files, rerun the entire process
 We hope that this serves as a useful resource for other researchers (or their RAs) who need to disseminate data and code for existing projects. Furthermore, we hope that creating awareness about these backend processes will encourage researchers to plan for them as they begin new projects, reducing the time and resources needed to prepare replication files in the future. Questions and feedback are very welcome!
 
 
-[1] See also J. Scott Long. 2008. The Workflow of Data Analysis Using Stata, and Christopher Gandrud. 2013. Reproducible Research in R and R Studio.
+[1] See also J. Scott Long. 2008. *The Workflow of Data Analysis Using Stata*, and Christopher Gandrud. 2013. *Reproducible Research in R and R Studio*.
