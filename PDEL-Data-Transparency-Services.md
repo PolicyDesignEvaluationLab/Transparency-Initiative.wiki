@@ -1,5 +1,3 @@
-# PDEL Data Transparency Initiative – Data Publication Services
-***
 Researchers, especially junior faculty under pressure to publish to make tenure, often do not have either the time nor the research support needed to clean, annotate and publish the data files at the conclusion of their research. Too often competing research demands and new projects take their attention away from this all-important step. Yet this is a crucial part of conducting transparent and reproducible social science:  it bolsters the quality of research by permitting replication, and it expands investments made in generating new data by permitting other authors to extend pre-existing data in dimensions not envisioned by the original PIs.  
 The intent of PDEL’s data publication services is to take datasets that are currently not in the public domain and put in the work required to anonymize and annotate them so that they are ready for publication and dissemination.  The end goal is to migrate the cleaned datasets and code into the UCSD Library Digital Collection at the end of each project.  
 
